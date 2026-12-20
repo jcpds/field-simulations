@@ -1,6 +1,8 @@
 # E/B Field Sandbox
 
-Interactive Windows desktop prototype for exploring qualitative 2D electrostatic and magnetic field layouts.
+[Portfolio](https://jcpds.github.io/) · [Watch demo on YouTube](https://youtu.be/HO5CrKGWZ30)
+
+Move field sources around a 2D workspace to explore how their arrangement affects electrostatic and magnetic field patterns. This Windows desktop prototype is designed for qualitative comparisons.
 
 ## Setup
 
